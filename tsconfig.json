@@ -1,9 +1,32 @@
 {
   "compilerOptions": {
-    "target": "ES2022", "lib": ["ES2022", "DOM", "DOM.Iterable"], "module": "ESNext",
-    "moduleResolution": "bundler", "jsx": "react-jsx", "strict": true, "noEmit": true,
-    "skipLibCheck": true, "types": ["vite/client"], "allowImportingTsExtensions": true,
-    "noUnusedLocals": true, "isolatedModules": true
+    "target": "ES2022",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "types": [
+      "vite/client"
+    ],
+    "allowImportingTsExtensions": true,
+    "noUnusedLocals": true,
+    "isolatedModules": true,
+    "paths": {
+      "@rh/ui": [
+        "./ui/src/index.ts"
+      ]
+    }
   },
-  "include": ["src", "vite.config.ts", "../../packages/ui/src"]
+  "include": [
+    "src",
+    "ui/src",
+    "vite.config.ts"
+  ]
 }
